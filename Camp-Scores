@@ -1,0 +1,14 @@
+  {
+        "id": "1",
+        "name": "Chat Gpt",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/ChatGPT_logo.svg/1024px-ChatGPT_logo.svg.png",
+        "color": "#1E88E5",
+        "totalScore": 350,
+        "activities": [
+          {"activityName": "لعبة كبرى", "score": 50},
+          {"activityName": "صيحة", "score": 75},
+          {"activityName": "مسابقة", "score": 100},
+          {"activityName": "سهرة", "score": 70},
+          {"activityName": "لجان عمل", "score": 55}
+        ]
+      }
